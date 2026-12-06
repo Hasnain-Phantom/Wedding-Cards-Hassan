@@ -1,0 +1,9 @@
+Assets/
+.claude/
+*.mp4
+rsvp-google-sheet/
+og/
+sites/
+tools/
+README.md
+.gitignore

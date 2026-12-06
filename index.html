@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#3a0a12" />
+  <title>Valima · Hassan Arshad · 20 December 2026</title>
+  <meta name="description" content="You are warmly invited to the Valima ceremony of Hassan Arshad — Sunday, 20 December 2026, Al-Rafique Banquet, Latifabad, Hyderabad." />
+  <!-- link preview (WhatsApp, Facebook, Messenger, iMessage, X) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Valima Invitation" />
+  <meta property="og:url" content="https://hassanweddinginvitation.vercel.app/" />
+  <meta property="og:title" content="💌 You're Invited · Valima of Hassan Arshad" />
+  <meta property="og:description" content="Join our joy on Sunday, 20 December 2026 at Al-Rafique Banquet, Latifabad, Hyderabad. Tap to open your invitation." />
+  <meta property="og:image" content="https://hassanweddinginvitation.vercel.app/og-invited.jpg" />
+  <meta property="og:image:secure_url" content="https://hassanweddinginvitation.vercel.app/og-invited.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="You Are Invited — Valima of Hassan Arshad, Sunday 20 December 2026" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="💌 You're Invited · Valima of Hassan Arshad" />
+  <meta name="twitter:description" content="Join our joy on Sunday, 20 December 2026 at Al-Rafique Banquet, Latifabad, Hyderabad." />
+  <meta name="twitter:image" content="https://hassanweddinginvitation.vercel.app/og-invited.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- music toggle -->
+    <button id="musicBtn" class="music-btn paused" aria-label="Toggle music" hidden>
+      <span class="bars"><i></i><i></i><i></i><i></i></span>
+      <svg class="note" viewBox="0 0 24 24"><path d="M9 18.5a2.5 2.5 0 1 1-2-2.45V5l11-2v11.5a2.5 2.5 0 1 1-2-2.45V6.3L9 7.6z" fill="currentColor"/></svg>
+    </button>
+    <audio id="bgm" src="audio/alfaz.mp3" loop preload="auto"></audio>
+
+    <!-- ===================== SCROLLING INVITATION ===================== -->
+    <div id="scroller">
+
+      <!-- 03 · MAIN INVITATION -->
+      <section class="sec sec-hero ivory" id="hero">
+        <div class="hero-frame" data-svg="heroArch"></div>
+        <div class="hero-flowers" data-svg="heroFlowers"></div>
+        <div class="lantern-hang l-left"><div data-svg="lantern"></div></div>
+        <div class="lantern-hang l-right"><div data-svg="lantern"></div></div>
+        <div class="petals"></div>
+        <div class="hero-content">
+          <p class="bismillah arabic">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+          <p class="invite-line">You are cordially invited to<br />the <b>Valima Ceremony</b> of</p>
+          <i class="hs hs-a"></i>
+          <h1 class="script name name-1"><span>Hassan Arshad</span></h1>
+          <p class="son-line">S/o Arshad Ahmed (Late)</p>
+          <i class="hs hs-b"></i>
+          <p class="weds">with</p>
+          <h2 class="script name name-2"><span>Sheeba Tarique</span></h2>
+          <p class="son-line dau-line">D/O Tarique Ali Arain</p>
+          <i class="hs hs-c"></i>
+          <p class="arabic inshallah">اِنْ شَاءَ اللّٰهُ</p>
+          <i class="hs hs-1"></i>
+          <div class="divider" data-svg="divider"></div>
+          <p class="on-date">On <b>Sunday, 20<sup>th</sup> Dec: 2026</b></p>
+          <p class="at-venue">at <b>Al-Rafique Banquet</b></p>
+          <i class="hs hs-d"></i>
+          <a class="btn btn-ghost map-btn" id="heroMap" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+            View on map
+          </a>
+          <i class="hs hs-2"></i>
+          <div class="timings">
+            <p class="t-head">Event Timings</p>
+            <p><span>Gathering</span><b>12:00 Noon</b></p>
+            <p><span>Lunch</span><b>01:00 p.m.</b></p>
+          </div>
+        </div>
+        <div class="hero-roses" data-svg="roseBank"></div>
+        <div class="scallop bottom"></div>
+        <div class="scroll-hint"><span>Scroll</span><i></i></div>
+      </section>
+
+      <!-- 04 · PARCHMENT SCROLL (pinned, unrolls with scroll) -->
+      <div class="letter-track" id="letterTrack">
+      <section class="sec sec-letter damask-bg" id="letter">
+        <div class="lace lace-tl"></div><div class="lace lace-tr"></div>
+        <div class="lace lace-bl"></div><div class="lace lace-br"></div>
+        <div class="scroll-wrap">
+          <div class="roller roller-top"><i class="knob l"></i><i class="knob r"></i></div>
+          <div class="paper">
+            <div class="paper-inner">
+              <div class="ornament" data-svg="crown"></div>
+              <p class="arabic verse">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+              <p class="translation">“And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy.”</p>
+              <p class="ref">Surah Ar-Rum · 30:21</p>
+              <div class="divider small" data-svg="divider"></div>
+              <p class="script dear">Dear Family &amp; Friends,</p>
+              <p class="letter-body">Mr. &amp; Mrs. Amjad Ali Arain request the honour of your presence at the Valima Ceremony of their beloved son.</p>
+              <p class="letter-body">Awaiting to welcome all family members.</p>
+              <p class="sign-pre">With love and duas,</p>
+              <p class="script sign">Hassan Arshad</p>
+              <div class="mini-seal" data-svg="miniSeal"></div>
+            </div>
+          </div>
+          <div class="roller roller-bottom"><i class="knob l"></i><i class="knob r"></i></div>
+        </div>
+        <div class="unroll-hint"><span>Scroll to unroll</span><i></i></div>
+      </section>
+      </div>
+
+      <!-- 05 · FAMILIES -->
+      <section class="sec sec-families ivory" id="families">
+        <div class="scallop top"></div>
+        <p class="eyebrow lined">Our Families</p>
+        <div class="windows">
+          <div class="jharokha">
+            <div data-svg="jharokha"></div>
+            <div class="jh-text">
+              <small>Mr &amp; Mrs</small>
+              <b>Amjad Ali<br />Arain</b>
+              <em>the groom’s family</em>
+            </div>
+            <div class="shutters"><i class="sh l"></i><i class="sh r"></i></div>
+          </div>
+          <span class="amp">&amp;</span>
+          <div class="jharokha">
+            <div data-svg="jharokha"></div>
+            <div class="jh-text">
+              <small>Mr &amp; Mrs</small>
+              <b>Tarique Ali<br />Arain</b>
+              <em>the bride’s family</em>
+            </div>
+            <div class="shutters"><i class="sh l"></i><i class="sh r"></i></div>
+          </div>
+          <div class="garland" data-svg="garland"></div>
+        </div>
+        <p class="request">request the honour of your presence<br />at the <b>Valima Ceremony</b> of their beloved son</p>
+        <p class="script fam-names"><span>Hassan Arshad</span></p>
+        <p class="son-of">S/o Arshad Ahmed (Late)</p>
+        <div class="scallop bottom"></div>
+      </section>
+
+      <!-- 06 · CELEBRATIONS (slider) -->
+      <section class="sec sec-events damask-bg" id="events">
+        <div class="lace lace-tl"></div><div class="lace lace-tr"></div>
+        <div class="lace lace-bl"></div><div class="lace lace-br"></div>
+        <p class="eyebrow light">Join us for</p>
+        <h2 class="script title light">The Celebration</h2>
+        <div class="carousel" id="carousel">
+          <div class="track" id="track">
+            <article class="event-card">
+              <div class="ev-art" data-svg="thaal"></div>
+              <div class="ev-body">
+                <h3 class="script ev-name">Valima</h3>
+                <p class="ev-date">Sunday, 20 December 2026</p>
+                <p class="ev-time">12:00 noon onwards</p>
+                <div class="rule"></div>
+                <p class="ev-venue">Al-Rafique Banquet</p>
+                <p class="ev-addr">Near Public School Unit # 2, Latifabad, Hyderabad</p>
+                <p class="ev-label">Programme</p>
+                <ul class="ev-prog">
+                  <li><span>12:00 pm</span>Gathering</li>
+                  <li><span>01:00 pm</span>Lunch</li>
+                </ul>
+                <div class="ev-actions">
+                  <a class="btn btn-ghost" id="directions" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+                    Directions
+                  </a>
+                  <a class="btn btn-solid" id="addCal" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24"><path d="M7 2v2H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zm-2 7h14v10H5zm2 2v2h2v-2zm4 0v2h2v-2z" fill="currentColor"/></svg>
+                    Add to calendar
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="event-card">
+              <div class="ev-art" data-svg="family"></div>
+              <div class="ev-body">
+                <h3 class="script ev-name">With Love</h3>
+                <p class="ev-date">Awaiting to welcome</p>
+                <p class="ev-time">All family members</p>
+                <div class="rule"></div>
+                <p class="ev-venue">Mr. &amp; Mrs. Amjad Ali Arain</p>
+                <p class="ev-addr">and family</p>
+                <p class="ev-label">Contact</p>
+                <ul class="ev-prog contact">
+                  <li><a href="tel:+923298944779">0329-8944779</a></li>
+                  <li><a href="tel:+923070262603">0307-0262603</a></li>
+                </ul>
+                <div class="ev-actions">
+                  <a class="btn btn-ghost" href="tel:+923298944779">
+                    <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+                    Call
+                  </a>
+                  <a class="btn btn-solid" href="tel:+923070262603">
+                    <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+                    Call 2
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="dots" id="dots"><i class="on"></i><i></i></div>
+      </section>
+
+      <!-- 07 · COUNTDOWN -->
+      <section class="sec sec-count ivory" id="count">
+        <div class="scallop top"></div>
+        <div class="strings" data-svg="strings"></div>
+        <p class="eyebrow">Save the date</p>
+        <h2 class="script title">Counting the Days</h2>
+        <div class="heart-wrap">
+          <div class="corner-flower left" data-svg="cornerFlower"></div>
+          <div class="corner-flower right" data-svg="cornerFlower"></div>
+          <div class="heart">
+            <div class="heart-under">
+              <span class="h-day">Sunday</span>
+              <span class="h-num">20</span>
+              <span class="h-month">December 2026</span>
+            </div>
+            <canvas id="scratch" class="scratch"></canvas>
+            <div class="heart-outline" data-svg="heartOutline"></div>
+            <div class="scratch-demo" aria-hidden="true">
+              <i class="sd-trail"></i>
+              <div class="sd-hand">
+                <i class="sd-ripple"></i>
+                <svg viewBox="0 0 64 84"><g fill="#fffaf0" stroke="#6b1424" stroke-width="2.2" stroke-linejoin="round">
+                  <path d="M38 64 L22 64 C15 58 9 50 8 44 C7 39 12 37 15 40 L20 46 L20 10 C20 4 30 4 30 10 L30 32 C30 28 38 28 38 33 L38 36 C38 32 46 32 46 37 L46 40 C46 36 54 37 54 42 L54 52 C54 58 50 62 46 64 Z"/>
+                  <rect x="20" y="64" width="28" height="12" rx="3" fill="#7d1a2c"/></g>
+                  <path d="M30 36 V44 M38 38 V45 M46 41 V47" stroke="#c9a86a" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <p class="scratch-hint"></p>
+        </div>
+        <div class="cd-reveal" id="cdReveal">
+        <p class="eyebrow cd-head">Days left</p>
+        <div class="countdown">
+          <div class="cd"><b id="cdD">00</b><span>Days</span></div>
+          <div class="cd"><b id="cdH">00</b><span>Hours</span></div>
+          <div class="cd"><b id="cdM">00</b><span>Minutes</span></div>
+          <div class="cd"><b id="cdS">00</b><span>Seconds</span></div>
+        </div>
+        </div>
+        <a class="btn btn-solid" id="saveDate" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M7 2v2H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zm-2 7h14v10H5zm2 2v2h2v-2zm4 0v2h2v-2z" fill="currentColor"/></svg>
+          Save the date
+        </a>
+        <div class="scallop bottom"></div>
+      </section>
+
+      <!-- 08 · RSVP -->
+      <section class="sec sec-rsvp damask-bg" id="rsvp">
+        <div class="lace lace-tl"></div><div class="lace lace-tr"></div>
+        <p class="eyebrow light">Send your love</p>
+        <h2 class="script title light">Notes &amp; Duas</h2>
+        <div class="rsvp-stage" id="rsvpStage">
+        <form class="rsvp-card" id="rsvpForm" novalidate>
+          <div class="rc-corner tl" data-svg="laceCorner"></div>
+          <div class="rc-corner tr" data-svg="laceCorner"></div>
+          <div class="rc-corner bl" data-svg="laceCorner"></div>
+          <div class="rc-corner br" data-svg="laceCorner"></div>
+          <div class="quill" data-svg="quill"></div>
+          <p class="rc-head">A letter for the groom</p>
+
+          <label class="rc-label" for="rName">Name</label>
+          <input class="rc-input" id="rName" name="name" type="text" autocomplete="name" placeholder="as you would sign a card" maxlength="80" />
+          <p class="rc-err" data-for="name"></p>
+
+          <label class="rc-label" for="rNote">Leave a note or dua for Hassan Arshad</label>
+          <textarea class="rc-lines" id="rNote" name="note" rows="4" maxlength="400" placeholder="Write your wishes here…"></textarea>
+          <p class="rc-err" data-for="note"></p>
+
+          <button type="submit" class="btn btn-solid seal-send">
+            <span class="ss-seal" data-svg="seal"></span> Seal &amp; send
+          </button>
+          <p class="rc-status" id="rsvpStatus" role="status"></p>
+        </form>
+        <div class="rsvp-env" id="rsvpEnv" aria-hidden="true">
+          <div class="re-back damask"></div>
+          <div class="re-letter"></div>
+          <div class="re-front damask-light"></div>
+          <div class="re-flap damask"></div>
+          <div class="re-seal" data-svg="seal"></div>
+        </div>
+        <div class="rsvp-thanks" id="rsvpThanks" hidden>
+          <div class="rc-corner tl" data-svg="laceCorner"></div>
+          <div class="rc-corner tr" data-svg="laceCorner"></div>
+          <div class="rc-corner bl" data-svg="laceCorner"></div>
+          <div class="rc-corner br" data-svg="laceCorner"></div>
+          <div class="th-seal" data-svg="seal"></div>
+          <p class="script th-title">Thank you</p>
+          <p class="th-sub">Your letter has been delivered</p>
+          <div class="divider small" data-svg="divider"></div>
+          <p class="th-msg" id="thMsg"></p>
+          <p class="sign-pre">With love and duas,</p>
+          <p class="script th-sign">Hassan Arshad</p>
+        </div>
+        </div>
+        <div class="stationery" data-svg="stationery"></div>
+      </section>
+
+      <!-- 09 · CLOSING -->
+      <section class="sec sec-outro" id="outro">
+        <div class="scallop top"></div>
+        <div class="stars"></div>
+        <div class="float-lantern fl1"><div data-svg="lantern"></div></div>
+        <div class="float-lantern fl2"><div data-svg="lantern"></div></div>
+        <div class="float-lantern fl3"><div data-svg="lantern"></div></div>
+        <div class="float-lantern fl4"><div data-svg="lantern"></div></div>
+        <div class="moon" data-svg="moon"></div>
+        <p class="arabic dua">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+        <p class="dua-tr">“And He placed between you affection and mercy.”</p>
+        <p class="ref outro-ref">Surah Ar-Rum · 30:21</p>
+        <div class="divider small" data-svg="divider"></div>
+        <p class="outro-msg">Your presence and prayers will make our celebration even more special.</p>
+        <p class="sign-pre">With love and duas,</p>
+        <p class="script outro-sign">Hassan Arshad</p>
+        <p class="outro-family">and Family</p>
+        <button class="btn btn-solid lantern-btn" id="releaseBtn">
+          <span class="mini-lantern" data-svg="lantern"></span> Release a lantern
+        </button>
+        <div class="outro-mosque" data-svg="mosqueNight"></div>
+        <div class="sky-lanterns" id="skyLanterns"></div>
+      </section>
+
+      <!-- 10 · FOOTER / REPLAY -->
+      <footer class="sec-footer ivory">
+        <button class="btn btn-ghost" id="replayBtn">
+          <svg viewBox="0 0 24 24"><path d="M12 5V2L7 6l5 4V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z" fill="currentColor"/></svg>
+          Replay the invitation
+        </button>
+        <p class="made">Insha’Allah · 20 · 12 · 2026</p>
+        <a class="credit" id="credit" href="https://www.instagram.com/hii.hasnain/" target="_blank" rel="noopener" aria-label="Made with love by Hasnain Ahmed — open Instagram">
+          <span>Made with</span>
+          <svg class="cr-heart" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21.2 C5.6 16.1 1 12.2 1 7.2 1 3.8 3.6 1.2 6.9 1.2c2.1 0 3.9 1.1 5.1 2.8 1.2-1.7 3-2.8 5.1-2.8 3.3 0 5.9 2.6 5.9 6 0 5-4.6 8.9-11 14z" fill="#d42a46"/></svg>
+          <span>by</span>
+          <b>Hasnain Ahmed</b>
+          <svg class="cr-insta" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg>
+        </a>
+      </footer>
+    </div>
+
+    <!-- 02 · INVITATION COVER (overlay until opened) -->
+    <section class="cover" id="cover">
+      <div class="env">
+        <div class="env-lining"><div class="lining-lace" data-svg="liningLace"></div></div>
+        <div class="env-body damask"></div>
+        <div class="env-flap env-left damask-light"></div>
+        <div class="env-flap env-right damask-light"></div>
+        <div class="env-flap env-bottom damask"><div class="flap-lace" data-svg="bottomLace"></div></div>
+        <div class="env-top-wrap">
+          <div class="env-top damask"><div class="flap-lace" data-svg="topLace"></div></div>
+          <div class="env-top-back"></div>
+        </div>
+        <div class="lace lace-tl"></div><div class="lace lace-br"></div>
+        <div class="seal-glow"></div>
+        <button class="seal" id="seal" aria-label="Open the invitation">
+          <span class="half h1" data-svg="seal"></span>
+          <span class="half h2" data-svg="seal"></span>
+        </button>
+        <p class="tap-text">Tap to open</p>
+      </div>
+    </section>
+
+    <!-- 01 · OPENING / PRELOADER -->
+    <section id="preloader" class="preloader">
+      <div class="pl-art" data-svg="preArch"></div>
+      <p class="pl-text">Lighting the lanterns</p>
+      <p class="pl-pct"><span id="plPct">0</span>%</p>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Observer.min.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Vercel / editor settings
+.vercel
+.claude/
+
+# reference material (not part of the site)
+Assets/
+*.mp4
+
+# generated files
+og/og.png
+sites/
